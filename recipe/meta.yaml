@@ -7,8 +7,8 @@
 # anaconda called cctools.
 
 {% set name = "ndcctools" %}
-{% set version = "7.17.7" %}
-{% set src_checksum = "c7d7f84230bca1806bcaf6d56f14cd45a7a3f5ba601678f1802c01f8b83de79c" %}
+{% set version = "7.17.8" %}
+{% set src_checksum = "b0df73a86aa95623cbbb29a5f6f26717ae4b53c509c294c9a4888e950cfff02b" %}
 
 package:
   name: {{ name|lower }}
